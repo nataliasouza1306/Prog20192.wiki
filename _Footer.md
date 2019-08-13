@@ -1,0 +1,1 @@
+Área para informar aos usuários como usar seu projeto, ou dizer aos programadores como editar. 
