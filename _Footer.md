@@ -1,1 +1,1 @@
-Área para informar aos usuários como usar seu projeto, ou dizer aos programadores como editar. 
+Esse projeto deve ser utilizado para melhorar as linhas de código do cálculo do IMC, assim como a sua classificação. 
